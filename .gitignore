@@ -1,0 +1,4 @@
+# OS / editor temp files
+.DS_Store
+Thumbs.db
+*.log
